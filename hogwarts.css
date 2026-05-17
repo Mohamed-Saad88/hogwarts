@@ -1,0 +1,310 @@
+@import url('https://fonts.cdnfonts.com/css/harry-potter');
+
+.main {
+  background: url(images/hogwarts.png) no-repeat ;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  background-size: cover;
+  font-family: 'Harry Potter', sans-serif;
+  cursor: url(images/wand2.png) 0 0, auto;
+height: 750px;
+   z-index: 0;
+}
+.main .cover{
+  background-color: #ffffff49;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  z-index: 1; 
+  display: flex;
+
+}
+
+.header{
+ font-size: 2.9em;
+ position: absolute;
+ animation: bn 5s infinite;
+ top: 40%;
+}
+h5{
+  font-style: bold;
+  padding-top: 5%;
+ position: absolute;
+ color: #383636;
+ animation: bn 2s infinite;
+}
+@keyframes bn{
+  0%{
+    color: #216072;
+  }
+  50%{
+    color: #000;
+  }
+  100%{
+    color: #216072;
+}}
+
+.main2{
+  display: flex;
+  justify-content: center;
+  background-size: cover;
+  font-family: 'Harry Potter', sans-serif;
+  cursor: url(images/wand2.png) 0 0, auto;
+ background-color: rgb(5, 5, 19);
+ height: 550px;
+  
+}
+
+
+
+.houses{
+ font-size: 2.5em;
+ color: #fff;
+ padding-top: 30px;
+ 
+}
+.row{
+display: flex;
+align-items: center;
+height: 400px;
+position: absolute;
+margin-top: 120px;
+width: 80%;
+justify-content: space-between; 
+
+}
+
+.cards{
+border: 1px solid rgb(242, 236, 236);
+backdrop-filter: blur(20px);
+height: 50%;
+width: 200px;
+background-color: #ffffff56;
+text-align: center ;
+padding-top: 30px;
+font-size: 1.5em;
+transition: 0.7s;
+
+}
+
+
+
+.cards::after{
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  background-color: #16151568;
+  bottom: 50%;
+  right: 10px;
+  border: 2px solid white;
+}
+.imgHouses{
+  height: 40%;
+  position: absolute;
+  right: 60px;
+  top: 90px;
+  transition: 0.5s;
+}
+
+#login {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.507);
+  height: 450px;
+  justify-content: center;
+  border-radius: 8px;
+  text-align: center;
+  position:absolute;
+  width: 400px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px black;
+display: none;
+z-index: 99;
+
+}
+
+input {
+  margin: 16px 0 20px 35px;
+  border: none;
+  outline: none;
+  height: 100%;
+  width: 80%;
+  background: transparent;
+  font-size: 1em;
+
+}
+.inputBox {
+  position: relative;
+  width: 80%;
+  height: 50px;
+  border-bottom: 2px solid black;
+  margin: 30px 0 30px 30px;
+}
+
+.inputBox label {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  font-size: 1em;
+  font-weight: 500;
+  pointer-events: none;
+    transition: 0.3s;
+}
+
+input:focus~label , input:invalid~label  {
+  top: -5px;
+  font-size: 0.9em;
+  transition: 0.3s;
+}
+
+
+i{
+  right: 8px;
+  position: absolute;
+  font-size: 1.2em;
+  line-height: 57px;
+  margin-top: 10px;
+}
+
+.SUBMIT {
+  border-radius: 20px;
+  border: 3px rgb(255, 255, 255) solid;
+  width: 90%;
+  margin-top: 40px;
+  background-color: rgba(240, 248, 255, 0.039);
+  height: 30px;
+  font-size: 15px;
+  font-family: 'Harry Potter', sans-serif;
+  color: #fff;
+  cursor: pointer;
+  padding-top: 1%;
+}
+
+.SUBMIT:hover {
+  background-color: rgb(255, 255, 255);
+  transition: 0.5s;
+  color: #000;
+}
+
+h3{
+  text-shadow: black 2px 0 2px;
+  color: aliceblue;
+  animation: move 5s infinite;
+margin-top: 40px;
+
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 80%;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 99;
+  border-radius: 70px;
+  margin:10px 70px 0 70px;
+ backdrop-filter: blur(20px);
+   border: 2px solid rgba(255, 255, 255, 0.507);
+}
+
+
+.navigation a {
+  position: relative;
+  font-size: 1.1em;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 40px;
+}
+
+.navigation a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  border-radius: 5px;
+  bottom: -6px;
+  width: 100%;
+  height: 3px;
+  transform-origin: right;
+  background-color: #ffffff;
+  transform: scaleX(0);
+  transition: transform .5s;
+}
+
+.navigation a:hover::after {
+  transform-origin: left;
+  transform: scaleX(1);
+}
+
+.navigation .loginbtn {
+  width: 130px;
+  height: 50px;
+  background: transparent;
+  border: 2px solid rgb(255, 247, 247);
+  outline: none;
+  border-radius: 6px;
+  font-size: 1.1em;
+  font-weight: 500;
+  color: #fff;
+  margin-left: 40px;
+  font-family: 'Harry Potter', sans-serif;
+  cursor: pointer;
+
+}
+.forgot{
+  text-decoration: none;
+padding-right: 233px;
+color: #000;
+font-size: 0.8em;
+}
+.forgot:hover{
+  color: blue;
+  text-decoration:underline;
+  transition: 0.3s;
+}
+.navigation .loginbtn:hover {
+  background-color: #fff;
+  color: black;
+  transition: .5s;
+}
+
+.wrapper .icon{
+  width: 50px;
+  height: 50px;
+  background-color: #000;
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: #ffffff;
+  font-size: 2.1em;
+ justify-content: center;
+ align-items: center;
+ border-bottom-left-radius: 20px;
+ border-top-right-radius: 7px;
+ z-index: 1;
+ cursor: pointer;
+ transition: 0.2s;
+ 
+}
+.wrapper .icon:hover{
+background-color: red;
+}
+.house{
+ font-family: 'Harry Potter', sans-serif;
+  height: 750px;
+  background-color: #c23d3dff;
+  display: none;
+  justify-content: center;
+  top: 20px;
+}
+h2{
+  font-size: 3em;
+ padding-top: 50px;
+}

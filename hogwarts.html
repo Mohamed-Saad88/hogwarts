@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOGWARTS</title>
+    <link rel="stylesheet" href="hogwarts.css">
+    <link href="https://fonts.cdnfonts.com/css/harry-potter" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+<section class="main">
+    <div class="cover">  
+        <h1 class="header">WELLCOME TO HOGWARTS</h1>
+       <br> <h5>LOGIN TO JOIN OUR SCHOOL</h5>
+     </div>
+    <header>
+        <h3 style="font-size: 1.9em; color: white; font-family: 'Harry Potter', sans-serif; ">
+           HOGWARTS <img src="images/logo.png" alt="" style="position: absolute; margin-left:  20px; top: 25px;"></h3>
+        <nav class="navigation">
+            <a href="#">HOME</a>
+            <a href="#">SERVICES</a>
+            <a href="#">CONTANT</a>
+            <button class="loginbtn" onclick="addLogin()">Login</button>
+        </nav>
+
+    </header>
+
+      
+     
+        <div id="login">
+            <div class="wrapper" onclick="closeLogin()"><span class="icon">x</span></div>
+            <form>
+
+                <h1>LOGIN</h1>
+
+
+               
+                <br>
+                <div class="inputBox"> <i class="fa-solid fa-envelope"></i><input type="email"
+                        id="inp"><label>Email</label>
+                    <br>
+                </div>
+                <div class="inputBox"> <i class="fa-solid fa-lock"></i> <input type="password"
+                        id="inp"><label>Password</label>
+                </div>
+                <a href="#" class="forgot">Forgot Password?</a>
+                <br> <button class="SUBMIT" type="submit">SUBMIT</button>
+            </form>
+        </div>
+    </section>
+    <section class="main2">
+      <h1 class="houses"> HOUSES</h1>
+     <div class="row">
+      <div class="cards" onclick="showHouse1()" >GRYFFINDOR <img src="images/grif.png" alt="" class="imgHouses" ></div>
+       <div class="cards"  onclick="showHouse4()">HUFFLEPUFF<img src="images/huf.png" alt="" class="imgHouses"></div>
+       <div class="cards" onclick="showHouse2()">RAVENCLAW <img src="images/rev.png" alt="" class="imgHouses" ></div>
+       <div class="cards"  onclick="showHouse3()" >SLYTHERIN <img src="images/slyth.png" alt="" class="imgHouses" ></div>
+
+    </div>
+    </section>
+    <section class="house" id="house1">
+    <h2>GRYFFINDOR</h2>
+    </section>
+    <section class="house" id="house2"  style="background: blue;">
+    <h2>RAVENCLAW</h2>
+    </section>
+    <section class="house" id="house3" style="background: green;">
+    <h2>SLYTHERIN</h2>
+    </section>
+    <section class="house" id="house4"  style="background: orangered;">
+    <h2>HUFFLEPUFF</h2>
+    </section>
+   
+    <script src="hogwarts.js"></script>
+</body>
+
+</html>
